@@ -1,0 +1,1095 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+  font-family: metropolis;
+  src: url(../Assets/fonts/black.otf);
+}
+@font-face {
+  font-family: metropolis-Medium;
+  src: url(../Assets/fonts/black.otf);
+}
+:root {
+    --primary-color: #ED017F;
+    --secondary-color: #343434;
+    --gray-color: #999999;
+    --black-color: #010101;
+    --footer-list-color:#676767;
+}
+
+body {
+  font-family: metropolis-Medium,sans-serif;
+}
+
+.container {
+    max-width: 1396px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.col-4 {
+    width: calc(8.33% * 4);
+    padding: 0 15px;
+}
+
+.col-8 {
+    width: calc(8.33% * 7);
+    padding: 0 15px;
+}
+
+.col-3 {
+    width: calc(8.33% * 3);
+    padding: 0 15px;
+}
+
+.col-2 {
+    width: 20%;
+    padding: 0 15px;
+}
+
+
+.loan {
+    display: flex;
+    align-items: center;
+}
+
+
+.primary-btn {
+    padding: 18px 29.64px 16.17px 30.2px;
+    background: var(--primary-color);
+    color: #fff;
+    border-radius: 4px;
+    border: 2px solid transparent;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 20px;
+    font-family: metropolis-Medium,sans-serif;
+    text-transform: uppercase;
+}
+
+.primary-btn:hover {
+    background: none;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+
+.secondary-btn {
+    padding: 18px 29.64px 16.17px 30.2px;
+    color: var(--primary-color);
+    border-radius: 4px;
+    border: 2px solid var(--primary-color);
+    font-size: 12px;
+    line-height: 20px;
+    font-family: metropolis-Medium, sans-serif;
+    text-transform: uppercase;
+    margin-left: 20px;
+}
+
+.secondary-btn:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+.title-1 {
+    font-size: 63px;
+    line-height: 63px;
+    font-family: metropolis-Medium, sans-serif;
+    color: var(--black-color);
+}
+.title-2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 43px;
+    color: #343434;
+    font-family: metropolis-bold, sans-serif;
+    text-transform: capitalize;
+}
+
+
+
+/*
+=================
+ NAVBAR SECTION
+=================
+*/
+
+.nav-logo a {
+    width: 175px;
+}
+
+.nav-logo a img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+nav,
+.navbar-collapsed ul,
+.navbar-collapsed,
+.search-icon {
+    display: flex;
+    align-items: center;
+}
+
+
+.search-icon {
+    width: 24px;
+    margin-right: 27px;
+    cursor: pointer;
+}
+
+.search-icon > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.navbar-collapsed {
+    flex-grow: 1;
+}
+
+.navbar-collapsed ul {
+    margin: 0 auto;
+}
+
+.nav-item {
+    margin-right: 41.6px;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    color: var(--black-color);
+    font-family: metropolis-regular, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+.hdr-sec {
+    padding: 15px 0;
+}
+
+
+.navbar-toggler {
+    display: none;
+}
+
+.sm-nav-btn {
+    display: none;
+}
+
+
+ /*
+ ====================
+  LOAN SECTION
+ ====================
+ */
+.title-1 {
+  max-width: 467px;
+}
+
+.loan-sec {
+    min-height: 654px;
+}
+
+.loan-row {
+    align-items: center;
+    flex-wrap: wrap-reverse;
+}
+
+.loan-content {
+    padding-top: 111px;
+}
+
+.loan-para {
+    max-width: 391.74px;
+    font-size: 16px;
+    line-height: 22px;
+    font-family: metropolis-regular, sans-serif;
+    color: #676767;
+    margin: 23px 0 42px;
+}
+
+.social-links {
+    margin-top: 47px;
+}
+
+.social-links ul {
+    display: flex;
+    align-items: center;
+}
+
+.social-logo-item {
+    width: 24px;
+    height: 24px;
+}
+
+.social-logo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.social-logo-item {
+    margin-right: 16px;
+}
+
+.fb-icon {
+    margin-left: 85px;
+}
+
+
+.social-logo-icon {
+    display: flex;
+    align-items: center;
+}
+
+.social-logo-icon span {
+    margin-left: 11px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 1px;
+    color: var(--black-color);
+    font-family: metropolis-Medium, sans-serif;
+}
+
+.contain {
+    position: relative;
+}
+
+.contain::after {
+    content: "";
+    width: 1px;
+    height: 100%;
+    background: #CCCCCC;
+    top: 0;
+    right: -85px;
+    position: absolute;
+}
+
+.loan-img {
+    max-width: 932px;
+    max-height: 654px;
+    position: relative;
+}
+
+.loan-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.float-btn-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 197.57px;
+    height: 71px;
+    border-radius: 55px;
+    background: #fff;
+    box-shadow: 0px 0px 15px #0101011b;
+    position: absolute;
+    top: 2px;
+    left: 50px;
+}
+
+.left-btn-img {
+    width: 30.65px;
+    margin-right: 20px;
+}
+
+.left-btn-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.float-btn-left p {
+    font-size: 18px;
+    line-height: 22px;
+    font-family: metropolis-Medium, sans-serif;
+    color: #343434;
+}
+
+
+
+.float-btn-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 197.57px;
+    height: 71px;
+    border-radius: 55px;
+    background: #fff;
+    box-shadow: 0px 0px 15px #0101011b;
+    position: absolute;
+    top: 100px;
+    right: 48px;
+}
+
+.right-btn-img {
+    width: 30.65px;
+    margin-right: 20px;
+}
+
+.right-btn-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.float-btn-right p {
+    font-size: 18px;
+    line-height: 22px;
+    font-family: metropolis-Medium, sans-serif;
+    color: #343434;
+}
+
+.loan-btn{
+    display: flex;
+}
+
+
+/*
+=======================
+ CUSTOMER SECTION 
+=======================
+*/
+.customer-sec.title-2 {
+    max-width: 749.73px;
+}
+.customer-sec{
+    padding: 70px 0 30px;
+}
+
+.customer-hdr {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.customer-hdr p {
+    max-width: 622.42px;
+    font-size: 16px;
+    line-height:calc(22/16);
+    color: var(--gray-color);
+    font-family: metropolis-regular, sans-serif;
+    margin: 20px auto 76px;
+}
+
+.customer-card {
+    max-width: 259px;
+    max-height: 231px;
+    margin: 0 auto 50px;
+}
+
+
+.customer-card .card-icon {
+    width: 37px;
+}
+
+.customer-card .card-icon img {
+    width: 100%;
+    height: 100;
+    object-fit: cover;
+    filter: drop-shadow(4px 1px 4px #ed017f9d);
+}
+
+
+.title-3 {
+    font-size: 22px;
+    line-height: 22px;
+    font-family: metropolis-bold, sans-serif;
+    font-weight: 600;
+    color: #363940;
+    margin: 18px 0 10px;
+}
+
+.customer-card p {
+    max-width: 160px;
+    font-size: 14px;
+    line-height: calc(24/14);
+    font-family: metropolis-regular, sans-serif;
+    color: #999999;
+}
+
+
+
+
+/*
+======================
+ SERVICE SECTION
+======================
+ */
+.service-sec {
+    min-height: 793px;
+    background: #FEF9FC;
+    padding: 99px 0 70px;
+}
+.service-sec.title-2 {
+    max-width: 214.07px;
+}
+
+.service-hdr {
+    text-align: center;
+}
+
+.service-hdr p {
+    max-width: 791.88px;
+    font-size: 16px;
+    line-height: 22px;
+    color: var(--gray-color);
+    font-family: metropolis-regular, sans-serif;
+    margin: 18px auto 64px;
+}
+
+
+.service-card {
+    margin: 0 auto;
+}
+
+.service-img {
+    margin-bottom: 22px;
+}
+
+.service-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.title-4 {
+    font-size: 21px;
+    line-height: 35px;
+    letter-spacing: 1px;
+    color: #363940;
+    font-family: metropolis-regular, sans-serif;
+    max-width: 190px;
+    text-transform: uppercase;
+}
+
+.service-card-btn {
+    width: 37px;
+    margin-left: auto;
+}
+
+.service-card-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.service-card-text {
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+/* 
+=====================
+OUR RESULT SECTION
+=====================
+*/
+.result-sec.title-2{
+    max-width: 474.05px;
+}
+.result-sec {
+    min-height: 648px;
+    padding: 99px 0 0px;
+}
+
+.result-hdr {
+    text-align: center;
+}
+
+.result-hdr p {
+    max-width: 520.6px;
+    color: var(--gray-color);
+    margin: 20px auto 91px;
+    font-size: 16px;
+    line-height: 22px;
+    font-family: metropolis-regular, sans-serif;
+}
+
+.result-content {
+    max-width: 172px;
+    margin: 0 auto 55px;
+}
+
+.result-content span {
+    max-width: 190px;
+    font-family: metropolis-bold, sans-serif;
+    font-weight: 700;
+    font-size: 35px;
+     color: var(--secondary-color);
+}
+
+.result-content p {
+    font-size: 16px;
+    line-height: calc(25/16);
+    letter-spacing: 1px;
+    font-family: metropolis-regular, sans-serif;
+    color: var(--gray-color);
+    margin: 8px 0 12px;
+    text-transform: uppercase;
+}
+
+span.active {
+    color: var(--primary-color);
+}
+span:hover {
+    color: var(--primary-color);
+}
+
+
+
+/*
+====================
+   Footer-Section
+====================
+*/
+.footer-sec {
+    padding: 87px 0;
+}
+
+.footer-hdr {
+    font-size: 18px;
+    font-weight: 600;
+    line-height:calc(22/18);
+    color: var(--black-color);
+    font-family: metropolis-bold, sans-serif;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.footer-para {
+    max-width: 180px;
+    font-size: 14px;
+    line-height: 22px;
+    color: var(--gray-color);
+    font-family: metropolis-regular, sans-serif;
+    margin-bottom: 36px;
+}
+
+.footer-sec .social-media-links ul {
+    display: flex;
+    align-items: center;
+}
+
+.footer-social-icon {
+    width: 24px;
+}
+
+.footer-social-icon img {
+    width: 100%;
+    height: 100;
+    object-fit: contain;
+}
+
+.footer-social-item {
+    margin-right: 16px;
+}
+
+.footer-hdr+ul li {
+    margin-bottom: 10px;
+}
+
+.footer-hdr+ul li a {
+    color: var(--footer-list-color) ;
+    font-size: 14px;
+    line-height: 22px;
+    font-family: metropolis-regular, sans-serif;
+}
+
+.call-content ul>li a {
+    display: flex;
+}
+
+.call-content img {
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+}
+
+.footer-row {
+    align-items: center;
+}
+
+.footer-call-no {
+    font-size: 17px;
+    line-height: 22px;
+    letter-spacing: 1px;
+    color: #010101;
+    font-family: metropolis-medium, sans-serif;
+    margin-left: 11px;
+}
+
+
+.footer-sec a:hover,
+.footer-call-no:hover {
+    color: var(--primary-color);
+}
+
+.call-content-center {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+
+
+
+
+
+
+
+
+/*
+===================
+  MEDIA QUARI
+===================
+*/
+
+/* 
+=====================
+        1200
+=====================
+*/
+@media screen and (max-width:1200px) {
+
+    /*NAVBAR SECTION*/
+
+    .navbar-collapsed,
+    .search-icon,
+    .sm-nav-btn .primary-btn {
+        display: none;
+    }
+
+    .hdr-sec.search-icon {
+        display: none ;
+    }
+
+    .navbar-toggler {
+        display: block;
+        margin-left: 20px;
+    }
+
+    .hdr-sec {
+        position: relative;
+    }
+
+    #nav-check:checked~.navbar-collapsed {
+        display: block;
+        position: absolute;
+        top: 122.55px;
+        background:white;
+        left: 0;
+        right: 0;
+        padding: 15px 0;
+        z-index: 89989;
+        height: 100vh;
+    }
+
+    .navbar-collapsed ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .nav-item {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+
+    .navbtn {
+        text-align: center;
+    }
+
+    .sm-nav-btn {
+        display: flex;
+        align-items: center;
+        margin-left: auto;
+    }
+
+    .sm-search-btn {
+        width: 24px;
+        margin-right: 27px;
+    }
+
+    .sm-search-btn img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+
+    /* LOAN SECTION */
+    .col-4,
+    .col-8 {
+        width: 100%;
+    }
+
+    .loan-img {
+        margin: 0 auto;
+    }
+
+    .loan-sec {
+        padding: 40px 0;
+    }
+
+    .loan-content {
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    .loan-content {
+       
+    }
+
+
+    /* OUR SERVICE SECTION */
+    .service-sec .col-3 {
+        width: 50%;
+    }
+
+    .service-card {
+        margin-bottom: 20px;
+        width: 100%;
+    }
+
+
+    .service-img {
+        width: 100%;
+        border-radius: 9px;
+    }
+
+    .service-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 9px;
+    }
+
+    .title-4 {
+        max-width: 100%;
+    }
+}
+
+/* 
+=====================
+        992
+=====================
+*/
+
+@media screen and (max-width:992px) {
+
+    /* FOOTER SECTION */
+    .footer-sec .col-2 {
+        width: 33.33%;
+    }
+
+    .footer-sec {
+        padding-bottom: 0;
+    }
+
+    .footer-content {
+        margin-bottom: 50px;
+    }
+
+    .call-content ul>li a {
+        justify-content: flex-start;
+    }
+
+}
+
+
+
+@media screen and (max-width:768px) {
+
+    .nav-logo a img {
+        width: 70%;
+        height: 70%;
+        object-fit: cover;
+    }
+
+    .navbar-collapsed {
+        top: 96.55px !important;
+    }
+
+
+    /* LOAN SECTION */
+    .loan-img {
+        width: 466px;
+    }
+
+    .float-btn-left {
+        left: 3px;
+    }
+
+    .float-btn-right {
+        top: 69px;
+        right: 5px;
+    }
+
+    .float-btn-left,
+    .float-btn-right {
+        width: 127px;
+        height: 49px;
+    }
+
+    .float-btn-left p,
+    .float-btn-right p {
+        font-size: 12px !important;
+    }
+
+    .left-btn-img img,
+    .right-btn-img img {
+        width: 60%;
+    }
+
+    .left-btn-img,
+    .right-btn-img {
+        margin-right: 0;
+    }
+
+    .title-1 {
+        font-size: 40px;
+        line-height: 45px;
+        text-transform: uppercase;
+    }
+
+
+    /* CUSTOMER SECTION */
+    .col-3 {
+        width: 33.33%;
+    }
+
+}
+
+/* 
+=====================
+        576
+=====================
+*/
+
+@media screen and (max-width:576px) {
+
+/* NAVBAR SECTION */
+    .nav-logo a img {
+        width: 60%;
+    }
+
+    .navbar-collapsed {
+        top: 80px !important;
+    }
+
+
+    .loan-img {
+        width: 260px;
+    }
+
+
+    .sm-nav-btn .primary-btn {
+        padding: 5px 5px !important;
+        font-size: 8px;
+    }
+
+    
+
+    .navbar-toggler {
+        margin-left: 5px;
+        
+    }
+
+    .sm-search-btn {
+        margin-right: 5px;
+    }
+
+
+    /* LOAN SECTION */
+   .loan-sec .secondary-btn{
+    flex-wrap: wrap;
+    margin-top: 15px;
+    margin-left: auto;
+}
+    .primary-btn {
+        padding: 9px 14px 8px 15px;
+        font-size: 8px;
+    }
+
+    .secondary-btn {
+        padding: 9px 14px 8px 15px;
+        font-size: 8px;
+    }
+
+    .float-btn-left p,
+    .float-btn-right p {
+        font-size: 8px !important;
+    }
+
+    .loan-btn{
+        display: block;
+    }
+
+
+
+    .float-btn-left,
+    .float-btn-right {
+        width: 97px;
+        height: 29px;
+    }
+
+    .float-btn-right {
+        top: 39px;
+        right: -14px;
+    }
+
+    .float-btn-left {
+        left: -15px;
+    }
+
+    /*CSUTOMER SECTION*/
+    .col-3 {
+        width: 50%;
+    }
+
+    .title-2 {
+        font-size: 30px;
+        line-height: 35px;
+    }
+
+    .title-3 {
+        font-size: 18px;
+    }
+
+
+
+
+    /* OUR SERVICE SECTION */
+    .service-sec .col-3 {
+        width: 100%;
+    }
+
+
+    .service-sec {
+        padding-bottom: 0;
+    }
+
+    .service-card {
+        width: 100%;
+        height: 100%;
+        margin-bottom: 45px;
+    }
+
+    .service-img {
+        width: 100%;
+    }
+
+    .title-4 {
+        max-width: 264px;
+
+    }
+
+
+    /*OUR RESULT SECTION*/
+    .result-sec .result-content span {
+        font-size: 25px;
+    }
+
+    .result-sec .result-content p {
+        font-size: 14px;
+    }
+
+
+
+
+    /* FOOTER SECTION */
+    .footer-sec .col-2 {
+        width: 50%;
+    }
+
+    .call-content {
+        padding: 0;
+    }
+
+    .call-content ul li a {
+        justify-content: flex-start;
+    }
+
+    .footer-social-icon {
+        width: 17px;
+    }
+
+}
+
+
+@media screen and (max-width:425px) {
+/* LOAN SECTION */
+
+
+
+    .navbar-collapsed {
+        top: 69px !important;
+    }
+
+    .title-1 {
+        font-size: 32px;
+    }
+
+/* RESULT SECTION */
+    .result-sec .result-content span {
+        font-size: 30px;
+    }
+
+    .result-sec .result-content p {
+        font-size: 10px;
+    }
+/* CUSTOMER  SECTION */
+    .customer-sec .customer-card .card-icon {
+        width: 27px;
+    }
+
+    .customer-sec .customer-card .title-3 {
+        font-size: 14px;
+    }
+
+    .customer-sec .customer-card p {
+        font-size: 9px;
+        line-height: 16px;
+
+    }
+ /* SERVICE SECTION */
+    .service-sec .title-4 {
+        font-size: 18px;
+    }
+}
